@@ -1,0 +1,32 @@
+NOP
+MOV r0 r1
+ADD r0 r1
+SUB r0 r1
+AND r0 r1
+OR r0 r1
+RLC r1
+RRC r1
+SETC
+CLRC
+PUSH r1
+POP r1
+OUT r1
+IN r1
+NOT r1
+NEG r1
+INC r1
+DEC r1
+JZ r1
+JN r1
+JC r1
+JV r1
+LOOP r0 r1
+JMP r1
+CALL r1
+RET
+RTI
+LDM r1 255
+LDD r1 255
+STD r1 255
+LDI r0 r1
+STI r0 r1
